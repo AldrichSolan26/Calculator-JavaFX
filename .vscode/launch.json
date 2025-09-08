@@ -1,0 +1,29 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "MVCCalculator",
+            "request": "launch",
+            "mainClass": "MVCCalculator",
+            "projectName": "Calculator1_cf5e086f",
+            "vmArgs": "--module-path \"c:\\Users\\aldri\\Downloads\\openjfx-24.0.2_windows-x64_bin-sdk\\javafx-sdk-24.0.2\\lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+        },
+        {
+            "type": "java",
+            "name": "CalculatorView",
+            "request": "launch",
+            "mainClass": "CalculatorView",
+            "projectName": "Calculator1_cf5e086f",
+            "vmArgs": "--module-path \"c:\\Users\\aldri\\Downloads\\openjfx-24.0.2_windows-x64_bin-sdk\\javafx-sdk-24.0.2\\lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "CalculatorModel",
+            "request": "launch",
+            "mainClass": "CalculatorModel",
+            "projectName": "Calculator1_cf5e086f"
+        }
+    ]
+}
